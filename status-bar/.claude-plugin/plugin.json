@@ -1,0 +1,1 @@
+{ "name": "status-bar", "version": "0.1.0", "description": "A bar above the prompt: context/5h/7d rings, prompt-cache warmth, and a Master prompt button.", "types": "./types/index.d.ts" }
